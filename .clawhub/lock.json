@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "skills": {
+    "xiaohongshu-mcp": {
+      "version": "1.0.0",
+      "installedAt": 1772513291929
+    },
+    "git": {
+      "version": "1.0.7",
+      "installedAt": 1772534712721
+    }
+  }
+}
